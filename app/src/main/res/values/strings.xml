@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MAGNUS</string>
+    <string name="widget_description">Open MAGNUS with one tap</string>
+    <string name="widget_hint">Tap to calculate</string>
+</resources>
